@@ -21,7 +21,7 @@ Personal Home Assistant widgets for energy, bins, calendars, lists and more. Cho
 ### 🐜 Fire Ant ID
 An independent iPhone guide for recording suspected fire ant sightings and finding official Australian reporting services. Built around optional photos, local records and user-controlled sharing. It supports expert assessment rather than automatically identifying a species.
 
-*In development. Public App Store availability not yet confirmed.*
+Free for iPhone in Australia. [App Store](https://apps.apple.com/au/app/fire-ant-id/id6828759615) · [Support & privacy](https://fireantid.agenticconsciousness.com.au/)
 
 ### 🛠️ Made 4 Tradies
 Practical tools for Australian tradies: business and website checks, Google review QR codes, editable review replies and job-photo captions.
